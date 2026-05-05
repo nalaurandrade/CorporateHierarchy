@@ -1,0 +1,17 @@
+﻿# Build outputs
+bin/
+obj/
+
+# Local .NET CLI/NuGet cache used by automation
+.dotnet_home/
+
+# User/local files
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
